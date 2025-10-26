@@ -1,0 +1,513 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background: #F7FBF9;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+.container {
+    display: flex;
+    min-height: 100vh;
+    max-width: 1920px;
+    margin: 0 auto;
+    position: relative;
+}
+
+/* Left Section */
+.left-section {
+    flex: 0 0 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    padding: 60px;
+    position: relative;
+    min-height: 100vh;
+}
+
+.illustration {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: min(763px, 80%);
+    max-width: 100%;
+    height: auto;
+    pointer-events: none;
+}
+
+.illustration img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.left-content {
+    position: relative;
+    z-index: 1;
+    max-width: 600px;
+    padding-top: 80px;
+}
+
+.main-title {
+    font-weight: 400;
+    font-size: 40px;
+    line-height: 55px;
+    color: #000000;
+    text-transform: capitalize;
+    margin-bottom: 30px;
+}
+
+.subtitle {
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 35px;
+    color: #A5A5A5;
+    max-width: 696px;
+}
+
+/* Right Section */
+.right-section {
+    flex: 0 0 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px;
+    min-height: 100vh;
+}
+
+.upload-card {
+    background: #FFFFFF;
+    box-shadow: 0px 2px 20px rgba(0, 68, 115, 0.15);
+    border-radius: 32px;
+    padding: 60px;
+    width: 100%;
+    max-width: min(943px, 100%);
+    min-height: 600px;
+    display: flex;
+    flex-direction: column;
+}
+
+.card-title {
+    font-weight: 500;
+    font-size: 36px;
+    line-height: 35px;
+    letter-spacing: 0.08em;
+    color: #070328;
+    margin-bottom: 40px;
+}
+
+/* Upload Area */
+.upload-area {
+    background: #F1FAFF;
+    border: 2px dashed #0039C2;
+    border-radius: 15px;
+    padding: 60px 40px;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-bottom: 60px;
+    min-height: 420px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.upload-area:hover {
+    background: #E3F2FD;
+    border-color: #1D4DFF;
+    transform: translateY(-2px);
+}
+
+.upload-area.dragover {
+    background: #D1E7FF;
+    border-color: #1D4DFF;
+    border-width: 3px;
+}
+
+.upload-icon {
+    margin-bottom: 30px;
+}
+
+.upload-text {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 32px;
+    color: #A5A5A5;
+    max-width: 499px;
+}
+
+.file-name {
+    font-weight: 500;
+    font-size: 18px;
+    color: #005CFF;
+    margin-top: 20px;
+    word-break: break-all;
+}
+
+/* Progress Section */
+.progress-section {
+    position: relative;
+    margin-bottom: 60px;
+}
+
+.progress-bar {
+    height: 4px;
+    background: #DCE0E7;
+    border-radius: 2px;
+    position: relative;
+    margin-bottom: 20px;
+}
+
+.progress-bar-active {
+    height: 100%;
+    width: 66%;
+    background: #7BA8FF;
+    border-radius: 2px;
+    transition: width 0.5s ease;
+}
+
+.progress-steps {
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+    max-width: 343px;
+}
+
+.step {
+    position: relative;
+}
+
+.step-circle {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background: #7BA8FF;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0px 7px 64px rgba(0, 0, 0, 0.07);
+    transition: all 0.3s ease;
+}
+
+.step.completed .step-circle {
+    background: #7BA8FF;
+}
+
+.step.active .step-circle {
+    background: #1D4DFF;
+}
+
+.step-number {
+    font-weight: 500;
+    font-size: 11px;
+    color: #FFFFFF;
+    text-transform: uppercase;
+}
+
+.check-icon {
+    width: 16px;
+    height: 16px;
+}
+
+/* Buttons */
+.button-group {
+    display: flex;
+    gap: 30px;
+    margin-top: auto;
+}
+
+.btn {
+    flex: 1;
+    height: 67px;
+    border: none;
+    border-radius: 8px;
+    font-family: 'Inter', sans-serif;
+    font-weight: 400;
+    font-size: 24px;
+    letter-spacing: 0.08em;
+    color: #FFFFFF;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-transform: capitalize;
+}
+
+.btn-secondary {
+    background: #63AEFF;
+}
+
+.btn-secondary:hover {
+    background: #4A9EFF;
+    transform: translateY(-2px);
+    box-shadow: 0px 4px 12px rgba(99, 174, 255, 0.4);
+}
+
+.btn-secondary:active {
+    transform: translateY(0);
+    box-shadow: 0px 2px 6px rgba(99, 174, 255, 0.4);
+}
+
+.btn-primary {
+    background: #005CFF;
+}
+
+.btn-primary:hover {
+    background: #0048CC;
+    transform: translateY(-2px);
+    box-shadow: 0px 4px 12px rgba(0, 92, 255, 0.4);
+}
+
+.btn-primary:active {
+    transform: translateY(0);
+    box-shadow: 0px 2px 6px rgba(0, 92, 255, 0.4);
+}
+
+.btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.btn:disabled:hover {
+    transform: none;
+    box-shadow: none;
+}
+
+/* Responsive Design */
+@media (max-width: 1600px) {
+    .left-section {
+        padding: 50px 40px;
+    }
+
+    .right-section {
+        padding: 40px 30px;
+    }
+
+    .upload-card {
+        padding: 50px 40px;
+    }
+
+    .card-title {
+        font-size: 32px;
+    }
+
+    .upload-area {
+        min-height: 360px;
+        padding: 50px 30px;
+    }
+}
+
+@media (max-width: 1400px) {
+    .container {
+        flex-direction: column;
+    }
+
+    .left-section {
+        flex: 1;
+        padding: 40px;
+        min-height: auto;
+        padding-bottom: 20px;
+    }
+
+    .left-content {
+        padding-top: 0;
+    }
+
+    .illustration {
+        position: relative;
+        width: min(600px, 80%);
+        max-width: 100%;
+        margin-top: 40px;
+        left: auto;
+        bottom: auto;
+    }
+
+    .main-title {
+        font-size: 32px;
+        line-height: 45px;
+    }
+
+    .subtitle {
+        font-size: 18px;
+        line-height: 30px;
+    }
+
+    .right-section {
+        flex: 1;
+        padding: 40px;
+        min-height: auto;
+    }
+
+    .upload-card {
+        padding: 40px;
+        max-width: 800px;
+    }
+}
+
+@media (max-width: 1024px) {
+    .upload-card {
+        padding: 35px;
+    }
+
+    .card-title {
+        font-size: 28px;
+        margin-bottom: 30px;
+    }
+
+    .upload-area {
+        min-height: 340px;
+        padding: 40px 25px;
+    }
+}
+
+@media (max-width: 768px) {
+    .left-section {
+        padding: 30px 20px;
+    }
+
+    .left-content {
+        max-width: 100%;
+    }
+
+    .illustration {
+        width: min(450px, 90%);
+        margin-top: 30px;
+    }
+
+    .main-title {
+        font-size: 28px;
+        line-height: 38px;
+    }
+
+    .subtitle {
+        font-size: 16px;
+        line-height: 26px;
+    }
+
+    .right-section {
+        padding: 20px;
+    }
+
+    .upload-card {
+        padding: 30px 20px;
+        border-radius: 24px;
+    }
+
+    .card-title {
+        font-size: 24px;
+        margin-bottom: 25px;
+    }
+
+    .upload-area {
+        padding: 35px 20px;
+        min-height: 300px;
+        margin-bottom: 40px;
+    }
+
+    .upload-text {
+        font-size: 14px;
+        line-height: 24px;
+    }
+
+    .progress-section {
+        margin-bottom: 40px;
+    }
+
+    .button-group {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .btn {
+        font-size: 20px;
+        height: 56px;
+    }
+
+    .progress-steps {
+        max-width: 220px;
+    }
+
+    .step-circle {
+        width: 28px;
+        height: 28px;
+    }
+}
+
+@media (max-width: 480px) {
+    .left-section {
+        padding: 25px 15px;
+    }
+
+    .illustration {
+        width: min(350px, 95%);
+        margin-top: 25px;
+    }
+
+    .main-title {
+        font-size: 24px;
+        line-height: 32px;
+    }
+
+    .subtitle {
+        font-size: 14px;
+        line-height: 22px;
+    }
+
+    .right-section {
+        padding: 15px;
+    }
+
+    .upload-card {
+        padding: 25px 15px;
+    }
+
+    .card-title {
+        font-size: 22px;
+        margin-bottom: 20px;
+    }
+
+    .upload-area {
+        min-height: 260px;
+        padding: 30px 15px;
+        margin-bottom: 30px;
+    }
+
+    .upload-icon {
+        width: 40px;
+        height: 40px;
+        margin-bottom: 20px;
+    }
+
+    .upload-text {
+        font-size: 13px;
+        line-height: 22px;
+    }
+
+    .file-name {
+        font-size: 14px;
+    }
+
+    .progress-section {
+        margin-bottom: 30px;
+    }
+
+    .progress-steps {
+        max-width: 180px;
+    }
+
+    .step-circle {
+        width: 24px;
+        height: 24px;
+    }
+
+    .btn {
+        font-size: 18px;
+        height: 50px;
+    }
+}
+

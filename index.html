@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Upload Your Resume</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <!-- Left Section with Illustration -->
+        <div class="left-section">
+            <div class="illustration">
+                <img src="illustration.svg" alt="Social illustration">
+            </div>
+            <div class="left-content">
+                <h1 class="main-title">finish! Upload your resume</h1>
+                <p class="subtitle">Upload your resume, the platform will help you parse and optimize, you can also skip this step</p>
+            </div>
+        </div>
+
+        <!-- Right Section with Upload Card -->
+        <div class="right-section">
+            <div class="upload-card">
+                <h2 class="card-title">Upload file</h2>
+                
+                <!-- Upload Area -->
+                <div class="upload-area" id="uploadArea">
+                    <input type="file" id="fileInput" accept=".pdf,.doc,.docx" hidden>
+                    <svg class="upload-icon" width="60" height="60" viewBox="0 0 60 60" fill="none">
+                        <path d="M30 10V40M30 10L20 20M30 10L40 20" stroke="#004ADE" stroke-width="3" stroke-linecap="round"/>
+                        <path d="M15 50H45" stroke="#004ADE" stroke-width="3" stroke-linecap="round"/>
+                    </svg>
+                    <p class="upload-text">Drag your resume file to this area, or click on the area to select the appropriate file to upload</p>
+                    <p class="file-name" id="fileName"></p>
+                </div>
+
+                <!-- Progress Bar -->
+                <div class="progress-section">
+                    <div class="progress-bar">
+                        <div class="progress-bar-active"></div>
+                    </div>
+                    <div class="progress-steps">
+                        <div class="step completed">
+                            <div class="step-circle">
+                                <svg class="check-icon" width="10" height="10" viewBox="0 0 10 10" fill="none">
+                                    <path d="M2 5L4 7L8 3" stroke="#1D4DFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </div>
+                        </div>
+                        <div class="step completed">
+                            <div class="step-circle">
+                                <svg class="check-icon" width="10" height="10" viewBox="0 0 10 10" fill="none">
+                                    <path d="M2 5L4 7L8 3" stroke="#1D4DFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </div>
+                        </div>
+                        <div class="step active">
+                            <div class="step-circle">
+                                <span class="step-number">3</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Action Buttons -->
+                <div class="button-group">
+                    <button class="btn btn-secondary" id="prevBtn">Last step</button>
+                    <button class="btn btn-primary" id="finishBtn">finish</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,15 @@
+{
+  "name": "Resume",
+  "version": "1.0.0",
+  "description": "Resume upload page with drag and drop functionality",
+  "main": "index.html",
+  "scripts": {
+    "start": "live-server --port=8080",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["resume", "upload", "drag-drop"],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {},
+  "private": true
+}
